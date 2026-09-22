@@ -1,0 +1,5 @@
+side = float(input("Enter square side: "))
+print("Area =", side * side)
+str1 = input("Enter a string: ")
+len1 = len(str1)
+print(len1)
